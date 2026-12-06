@@ -16,6 +16,4 @@ Open to internships and junior opportunities (on-site, hybrid or remote).
 
 ## 📫 Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eyup-emre-karakaya-a4287b383/)
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
